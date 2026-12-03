@@ -84,3 +84,6 @@ footer{padding-inline:calc((100% - var(--content))/2)}
 .projects::before{clip-path:inset(0 0 86% 0)}
 .projects:has(#tab2[aria-selected=true])::before,.projects:has(#tab3[aria-selected=true])::before{clip-path:polygon(0 0,100% 0,100% 14%,27.2% 14%,27.2% 15%,5.15% 15%,5.15% 14%,0 14%)}
 }
+
+/* V20: anchor mobile hero background to the same grid as chapter cards. */
+@media(max-width:767px){.hero-bg{left:0;right:0;width:auto}}
